@@ -3,7 +3,7 @@ Welcome to the Book-Microsoft-Visual-CSharp-StepbyStep wiki!
 ## CH01 Welcome to CSharp
 
 ## CH02 Working with variables
-A Solution file have the `.sln` suffix. A solution can contain one or more projects (`.csproj` suffix). 
+A Solution file have the `.sln` suffix. A **solution can contain one or more projects** (`.csproj` suffix). 
 If you open a project rather than a solution Visual Studio automatically creates a new solution file for it.
 
 `ListBox` control : Displays the list of data:

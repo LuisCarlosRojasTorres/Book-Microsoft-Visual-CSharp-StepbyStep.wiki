@@ -23,7 +23,7 @@ Rules:
 ### Declaring variables
 You must declare `type` and `name of a variable.`
 
-- C# doe nor allow `implicit variable declarations` (like python, Visual Basic and so on).
+- C# does not allow `implicit variable declarations` (like python, Visual Basic and so on).
 - **definite assignment rule** : C# does not allow you to use an unassigned variable. You must assign a value to a variable before you can use it (otherwise the program will not compile).
 
 ### Specifying numeric values
@@ -31,7 +31,7 @@ To assign a value to a `float`, `long` and `decimal`, you have to add a specific
 
 ``` cs
 float floatVariable = 0.42F;
-long longVariable = 0.42F;
+long longVariable = 42L;
 decimal decimalVariable = 0.42M;
 double doubleVariable = 0.42; // No sufix for him!
 ```
@@ -49,7 +49,7 @@ string stringVariable = "Rufo";
 Concatenate string values.
 
 The `.Net Framework` provides a method `Int32.Parse` to convert a string value to an integer.
-
+The CS lenguage permits to use remainder operator wit `float` and `double` values `7.0%2.4` returns `2.2`.
 #### String interpolation
 The $ symbol at the start of the string indicates that it is an interporlated string and thtat any expression between the `{` and `}` characteres should beevaluated and the result substituted in their place. Its performance is better than `+` operator.
 
@@ -57,4 +57,6 @@ The $ symbol at the start of the string indicates that it is an interporlated st
 Console.WriteLine("Hello"+userName.Text);
 Console.WriteLine($"Hello {userName.Text}");
 ```
+
+
 
